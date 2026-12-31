@@ -1,0 +1,17 @@
+{
+  "index.pck": {
+    "bytes": 314058640,
+    "sha256": "c81aafb79f582721e3fba810eb3f0f57fd7e326f5ee6c5a150227fb8af9cb0aa",
+    "parts": [
+      "chunks/index.pck.00.bin",
+      "chunks/index.pck.01.bin",
+      "chunks/index.pck.02.bin",
+      "chunks/index.pck.03.bin",
+      "chunks/index.pck.04.bin"
+    ]
+  },
+  "index.wasm": {
+    "bytes": 32012415,
+    "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+  }
+}

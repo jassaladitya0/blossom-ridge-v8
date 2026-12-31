@@ -1,0 +1,25 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAP_TEST mesh_count=1412 colliders=154 routes=14 length_m=3769.81791973114
+ROAD_CONTINUITY_TEST samples=379 problematic=0 max_vertical_error=2.29020690917969
+MAP_TEST_OK summit/harbor road collisions, guided car motion, manual motion=17.0369873046875m, day-night lamp state, all routes and weather initialized
+GARAGE_CAR_OK bmw_m4 wheel pivots=4 motion_m=4.00520181655884
+ENGINE_MAP_OK bmw_m4 rpm=3489 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK temerario wheel pivots=4 motion_m=4.07301092147827
+ENGINE_MAP_OK temerario rpm=2597 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK coupe360 wheel pivots=4 motion_m=3.47009205818176
+ENGINE_MAP_OK coupe360 rpm=2915 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK miller91 wheel pivots=4 motion_m=2.10086846351624
+ENGINE_MAP_OK miller91 rpm=1893 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK mustang_gt wheel pivots=4 motion_m=3.10686993598938
+ENGINE_MAP_OK mustang_gt rpm=2401 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK f50 wheel pivots=4 motion_m=3.74723196029663
+ENGINE_MAP_OK f50 rpm=2575 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK vintage5 wheel pivots=4 motion_m=2.01930093765259
+ENGINE_MAP_OK vintage5 rpm=1316 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK formula wheel pivots=4 motion_m=5.34364700317383
+ENGINE_MAP_OK formula rpm=4296 audio_layers=10 suspension_probes=4
+GARAGE_CAR_OK mustang1968 wheel pivots=4 motion_m=2.39854049682617
+ENGINE_MAP_OK mustang1968 rpm=1340 audio_layers=10 suspension_probes=4
+GARAGE_TEST_OK all nine selectable vehicles, new showroom, drive return, map tests
+MAP_DYNAMICS_OK brake from 59.1 km/h to 0.1 km/h

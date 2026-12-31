@@ -1,0 +1,1 @@
+window.BLOSSOM_FILES = {"index.pck":{"raw":314058640,"parts":["chunks/index.pck.00.bin","chunks/index.pck.01.bin","chunks/index.pck.02.bin","chunks/index.pck.03.bin","chunks/index.pck.04.bin"]},"index.wasm":{"raw":32012415}};
